@@ -387,7 +387,7 @@ select:focus-visible {
 .stats {
   background: var(--grey);
   color: white;
-  padding: 50px 0;
+  padding: 20px 0;
 }
 
 .stats-grid {
