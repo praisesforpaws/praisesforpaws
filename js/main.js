@@ -10,7 +10,7 @@
 
 const impactNumbers = {
   fundsRaised: 83,
-  events: 1
+  events: 2
 };
 
 
