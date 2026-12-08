@@ -390,6 +390,10 @@ select:focus-visible {
   padding: 20px 0;
 }
 
+.stats-section {
+   color: white;
+}
+
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
