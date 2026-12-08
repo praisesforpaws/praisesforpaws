@@ -407,6 +407,7 @@ select:focus-visible {
 
 .stat-label {
   font-weight: 700;
+   color: white;
 }
 
 .mission-box {
